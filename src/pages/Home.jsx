@@ -1,0 +1,13 @@
+import About from '../components/About';
+import Hero from '../components/Hero';
+import MenuSection from '../components/Menu/MenuSection';
+
+export default function Home() {
+  return (
+    <main>
+      <Hero />
+      <MenuSection />
+      <About />
+    </main>
+  );
+}
