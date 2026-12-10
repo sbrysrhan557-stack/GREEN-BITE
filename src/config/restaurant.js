@@ -23,7 +23,7 @@ export const RESTAURANT_CONFIG = {
   contact: {
     phoneDisplay: '0102 078 9236',
     phoneRaw: '+201020789236',
-    whatsappNumber: '201020789236',
+    whatsappNumber: '201208192768',
     email: 'orders@greenbite-kitchen.com',
   },
   location: {
